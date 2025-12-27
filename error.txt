@@ -1,0 +1,33 @@
+g++ : In file 
+included from cmd/cpp
+_runner/main.cpp:2:
+At line:1 char:1
++ g++ -O3 cmd/cpp_run
+ner/main.cpp -o 
+cpp_runner.exe 2>&1 
+| Out-File -En ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (In file   
+  include...ner/m    
+ain.cpp:2::Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+cmd/cpp_runner/itm_so
+urce.cpp:15: 
+warning: "_stdcall" 
+redefined
+   15 | #define 
+_stdcall
+      | 
+<built-in>: note: 
+this is the location 
+of the previous 
+definition
